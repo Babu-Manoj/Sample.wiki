@@ -1,6 +1,6 @@
 # Kit Contents and Packaging List
 
-## The Back Side of FAE Kit Robot
+### The Back Side of FAE Kit Robot
 
 ![image](https://github.com/Babu-Manoj/Sample/blob/main/Images/Picture1.png?raw=true)
 
@@ -16,7 +16,7 @@ As shown in the image:
    - Recommended 24V adaptor: [Phihong PPL300U-240](https://www.phihong.com/products/adapters/ppl300u-240/)
 8. **Panel Mount XT60 Male Connector**: Used for charging the robot battery. Please refer to the battery charging instructions to charge the battery.
 
-## Taking Out the AMR from the Case
+### Taking Out the AMR from the Case
 
 1. Open the case and take out the robot from the box.
    - ![Insert Image](#)
@@ -24,5 +24,4 @@ As shown in the image:
    - ![Insert Image](#)
 
 Once it is connected, we can start Foxglove. If the master is showing down or SSID is not visible on your PC, please see our troubleshooting page.
-```
 
