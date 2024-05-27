@@ -1,7 +1,8 @@
-```markdown
 # Kit Contents and Packaging List
 
 ## The Back Side of FAE Kit Robot
+
+
 
 As shown in the image:
 
