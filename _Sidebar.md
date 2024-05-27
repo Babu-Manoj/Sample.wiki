@@ -1,17 +1,17 @@
-# Sidebar
+### Sidebar
 
-## Introduction
+#### Introduction
 - [Home](Home)
 - [Getting Started](Getting-Started)
 - [About](About)
 
-## Documentation
+#### Documentation
 - [Installation](Installation)
 - [Usage](Usage)
 - [API Reference](API-Reference)
 - [FAQ](FAQ)
 
-## Contributing
+#### Contributing
 - [How to Contribute](How-to-Contribute)
 - [Code of Conduct](Code-of-Conduct)
 - [Changelog](Changelog)
