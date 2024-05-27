@@ -2,7 +2,7 @@
 
 ## The Back Side of FAE Kit Robot
 
-
+![image](https://github.com/Babu-Manoj/Sample/blob/main/Images/Picture1.png?raw=true)
 
 As shown in the image:
 
